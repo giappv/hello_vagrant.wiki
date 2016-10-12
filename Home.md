@@ -1,1 +1,1 @@
-Welcome to the hello_vagrant wiki!
+Please click [here](https://blog.beehexa.com) to visit my blog
